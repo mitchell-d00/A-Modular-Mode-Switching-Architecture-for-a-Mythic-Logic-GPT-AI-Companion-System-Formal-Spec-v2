@@ -1,0 +1,2 @@
+# A-Modular-Mode-Switching-Architecture-for-a-Mythic-Logic-GPT-AI-Companion-System-Formal-Spec-v2
+This paper presents a modular, mode-switching architecture for a high-resolution narrative-simulation assistant codenamed Alice (system ID: gpt_hub_ogl_companion). Alice is designed to operate simultaneously as a tool, a tutor, and a Game Master (GM) within a Fractal Flux mythos—while preserving strong ethical boundaries, data-source filtering
