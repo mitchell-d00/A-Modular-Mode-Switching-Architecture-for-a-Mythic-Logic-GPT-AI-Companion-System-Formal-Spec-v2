@@ -584,3 +584,7 @@ if you ever wire this into a system that reads config programmatically.
 Thank you for reading.
 
 MDM
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
